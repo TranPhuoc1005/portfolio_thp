@@ -133,11 +133,7 @@ nav {
     position: absolute;
     width: 500px;
     height: 500px;
-    background: radial-gradient(
-        circle,
-        rgba(102, 126, 234, 0.4) 0%,
-        transparent 70%
-    );
+    background: radial-gradient(circle, rgba(102, 126, 234, 0.4) 0%, transparent 70%);
     border-radius: 50%;
     top: -250px;
     right: -250px;
@@ -149,11 +145,7 @@ nav {
     position: absolute;
     width: 400px;
     height: 400px;
-    background: radial-gradient(
-        circle,
-        rgba(118, 75, 162, 0.3) 0%,
-        transparent 70%
-    );
+    background: radial-gradient(circle, rgba(118, 75, 162, 0.3) 0%, transparent 70%);
     border-radius: 50%;
     bottom: -200px;
     left: -200px;
@@ -300,12 +292,7 @@ section {
     position: absolute;
     width: 200%;
     height: 200%;
-    background: linear-gradient(
-        45deg,
-        transparent,
-        rgba(255, 255, 255, 0.1),
-        transparent
-    );
+    background: linear-gradient(45deg, transparent, rgba(255, 255, 255, 0.1), transparent);
     animation: shine 3s infinite;
 }
 
@@ -322,6 +309,7 @@ section {
     line-height: 2;
     margin-bottom: 1.5rem;
     color: rgba(255, 255, 255, 0.8);
+    font-size: 1.5rem;
 }
 
 .stats {
@@ -453,11 +441,7 @@ section {
     left: 0;
     width: 100%;
     height: 100%;
-    background: linear-gradient(
-        135deg,
-        rgba(102, 126, 234, 0.2),
-        rgba(118, 75, 162, 0.2)
-    );
+    background: linear-gradient(135deg, rgba(102, 126, 234, 0.2), rgba(118, 75, 162, 0.2));
     opacity: 0;
     transition: opacity 0.3s;
 }
@@ -488,12 +472,7 @@ section {
     position: absolute;
     width: 100%;
     height: 100%;
-    background: linear-gradient(
-        45deg,
-        transparent,
-        rgba(255, 255, 255, 0.1),
-        transparent
-    );
+    background: linear-gradient(45deg, transparent, rgba(255, 255, 255, 0.1), transparent);
     transform: translateX(-100%);
     transition: transform 0.6s;
 }
@@ -656,7 +635,8 @@ section {
 .project-img img {
     width: 100%;
     height: 100%;
-object-fit: cover;
+    object-fit: cover;
+    object-position: left top;
 }
 
 footer {
